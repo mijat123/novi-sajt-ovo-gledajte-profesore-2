@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mijat Vucinic</title>
+</head>
+<body>
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#0f172a,#1e293b,#111827);
+            color:white;
+            min-height:100vh;
+        }
+
+        header{
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        header h1{
+            font-size:60px;
+            margin-bottom:15px;
+            color:#38bdf8;
+        }
+
+        header p{
+            font-size:22px;
+            color:#d1d5db;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        .hero{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:50px;
+            flex-wrap:wrap;
+            margin-top:40px;
+        }
+
+        .hero img{
+            width:320px;
+            height:320px;
+            object-fit:cover;
+            border-radius:20px;
+            border:4px solid #38bdf8;
+            box-shadow:0 0 25px rgba(56,189,248,0.6);
+            transition:0.4s;
+        }
+
+        .hero img:hover{
+            transform:scale(1.05);
+        }
+
+        .about{
+            max-width:500px;
+        }
+
+        .about h2{
+            font-size:38px;
+            margin-bottom:20px;
+            color:#38bdf8;
+        }
+
+        .about p{
+            font-size:20px;
+            line-height:1.7;
+            color:#e5e7eb;
+        }
+
+        .buttons{
+            margin-top:30px;
+        }
+
+        button{
+            padding:15px 30px;
+            border:none;
+            border-radius:12px;
+            background:#38bdf8;
+            color:white;
+            font-size:18px;
+            cursor:pointer;
+            transition:0.3s;
+            margin-right:15px;
+        }
+
+        button:hover{
+            background:#0ea5e9;
+            transform:translateY(-3px);
+        }
+
+        #contactBox,
+        #successBox{
+            display:none;
+            margin-top:25px;
+            background:#1e293b;
+            padding:25px;
+            border-radius:15px;
+            animation:fade 0.5s ease;
+        }
+
+        @keyframes fade{
+            from{
+                opacity:0;
+                transform:translateY(20px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        table th,
+        table td{
+            border:1px solid #38bdf8;
+            padding:15px;
+            text-align:center;
+        }
+
+        table th{
+            background:#0ea5e9;
+        }
+
+        table tr{
+            background:#1f2937;
+        }
+
+        footer{
+            text-align:center;
+            padding:40px;
+            margin-top:60px;
+            color:#9ca3af;
+        }
+
+        .future{
+            margin-top:60px;
+            text-align:center;
+            padding:40px;
+            background:#111827;
+            border-radius:20px;
+            box-shadow:0 0 20px rgba(56,189,248,0.2);
+        }
+
+        .future h2{
+            font-size:42px;
+            margin-bottom:20px;
+            color:#38bdf8;
+        }
+
+        .future p{
+            font-size:22px;
+            line-height:1.8;
+            color:#d1d5db;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mijat Vucinic</h1>
+        <p>Future CEO • Racing Enthusiast • Student</p>
+    </header>
+
+    <div class="container">
+
+        <section class="hero">
+
+           
+            <img src="trkac.jpg" alt="Mijat">
+
+            <div class="about">
+
+                <h2>O meni</h2>
+
+                <p>
+                    Zovem se Mijat Vucinic, imam 17 godina i učenik sam
+                    Gimnazije Sveti Sava. Veliki sam ljubitelj automobila,
+                    brzine i motosporta. Moj cilj je da jednog dana postanem
+                    uspešan preduzetnik i CEO velike kompanije.
+                </p>
+
+                <div class="buttons">
+
+                    <button onclick="showContact()">
+                        Kontakt
+                    </button>
+
+                    <button onclick="showSuccess()">
+                        Moji uspesi
+                    </button>
+
+                </div>
+
+                <div id="contactBox">
+
+                    <h3>Kontakt informacije</h3>
+
+                    <br>
+
+                    <p>📧 Email: mijatvucinic@gmail.com</p>
+                    <p>📱 Telefon: +381 64 123 4567</p>
+                    <p>📍 Pozega, Srbija</p>
+                    <p>📸 Instagram: @mijatvucinic</p>
+
+                </div>
+
+                <div id="successBox">
+
+                    <h3>Moji uspesi</h3>
+
+                    <table>
+
+                        <tr>
+                            <th>Uspeh</th>
+                            <th>Godina</th>
+                        </tr>
+
+                        <tr>
+                            <td>🏆 Podium na downhill trci</td>
+                            <td>2025</td>
+                        </tr>
+
+                        <tr>
+                            <td>🏁 Pobeda u 10h Qatra</td>
+                            <td>2025</td>
+                        </tr>
+
+                        <tr>
+                            <td>🏎 Poseta Formula 1 trci</td>
+                            <td>2024</td>
+                        </tr>
+
+                        <tr>
+                            <td>🚴 Takmičenje u ekstremnim sportovima</td>
+                            <td>2025</td>
+                        </tr>
+
+                        <tr>
+                            <td>💻 Izrada sopstvenog web sajta</td>
+                            <td>2026</td>
+                        </tr>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="future">
+
+            <h2>Budući CEO</h2>
+
+            <p>
+                Ambiciozan, disciplinovan i spreman za velike stvari.
+                Verujem da su trud, rad i posvećenost ključ uspeha.
+                Moj cilj je da jednog dana vodim sopstvenu kompaniju,
+                spojim ljubav prema tehnologiji i automobilima i ostavim
+                trag u svetu biznisa i motorsporta.
+            </p>
+
+        </section>
+
+    </div>
+
+    <footer>
+        © 2026 Mijat Vucinic | All Rights Reserved
+    </footer>
+
+    <script>
+
+        function showContact(){
+
+            let box = document.getElementById("contactBox");
+
+            if(box.style.display === "block"){
+                box.style.display = "none";
+            }else{
+                box.style.display = "block";
+            }
+        }
+
+        function showSuccess(){
+
+            let box = document.getElementById("successBox");
+
+            if(box.style.display === "block"){
+                box.style.display = "none";
+            }else{
+                box.style.display = "block";
+            }
+        }
+
+    </script>
+</body>
+</html>
